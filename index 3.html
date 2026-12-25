@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <title>Ты попался 💀</title>
+  <style>
+    html,
+    body {
+      margin: 0;
+      width: 100%;
+      height: 100%;
+      background: black;
+    }
+  </style>
+</head>
+
+<body>
+  <script>
+    const questions = [
+  "Ты уверен?",
+  "Точно уверен?",
+  "А может НЕ НАДО?",
+  "Ты серьёзно?",
+  "ПОЧЕМУ ТЫ НАЖИМАЕШЬ OK?",
+  "Последний раз спрашиваю...",
+  "А если нет?",
+  "Ты заикаться начал? 😂",
+  "Ну закрой меня!",
+  "ТЫ НЕ УСТАЛ?",
+  "Ладно, ещё один вопрос...",
+];
+
+let i = 0;
+let running = true;
+
+function spam() {
+  if (!running) return;
+
+  alert(questions[i % questions.length]);
+  i++;
+
+  if (i < 100) {
+    setTimeout(spam, 50);
+  }
+}
+
+setTimeout(spam, 500);
+  </script>
+</body>
+
+</html>
